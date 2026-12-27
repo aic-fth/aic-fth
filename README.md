@@ -34,68 +34,15 @@ as I develop my skills.
 - Exploring full-stack development and UI/UX design.
 - Preparing for internships and beginner-level projects.
 
-## `BOOT SEQUENCE`
+## `CONTRIBUTION CATS`
 
-A tiny terminal adventure. Recover the missing boot disk and start FAITH.EXE.
-Open one choice at a time; follow the clues to find the working disk.
+Two pixel cats roam my contribution playground, with crates, plants, and a little rest stop.
 
-```text
-BOOT ERROR: system disk not found.
-Three disks sit beside the monitor.
-Clue: the working disk has a label, but no version number.
-```
-
-<details>
-<summary>Insert BACKUP_01</summary>
-
-<p><code>READ ERROR</code> &mdash; This backup contains only an unfinished README.</p>
-<p>Close this choice and try another disk.</p>
-
-</details>
-
-<details>
-<summary>Insert the unlabeled disk</summary>
-
-<p><code>EMPTY DISK</code> &mdash; Plenty of room for ideas. No operating system.</p>
-<p>Close this choice and try another disk.</p>
-
-</details>
-
-<details>
-<summary>Insert FAITH_SYS</summary>
-
-<p><code>SYSTEM FOUND</code> &mdash; One last check before startup.</p>
-<p>The terminal asks: <strong>Which command shows the files in this directory?</strong></p>
-
-<details>
-<summary>Run DIR</summary>
-
-<pre>DIRECTORY CONTENTS
-  FAITH.EXE
-  IDEAS.TXT
-  COFFEE.LOG
-
-&gt; FAITH.EXE
-BOOT SUCCESSFUL.
-HELLO, INTERNET.
-
-You brought the system online.</pre>
-
-<p><strong>You win.</strong> Your reward: one imaginary floppy disk and a fresh start.</p>
-
-</details>
-
-<details>
-<summary>Run CLS</summary>
-
-<p><code>SCREEN CLEARED</code> &mdash; A clean screen, but the files are still hidden.</p>
-<p>Close this command and try the other one.</p>
-
-</details>
-
-</details>
-
-<sub>To replay, close the open choices. No scores, saves, or installation required.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-cat-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/contribution-cat.svg" />
+  <img src="assets/contribution-cat.svg" width="100%" alt="Orange and gray pixel cats roam separate routes around crates and plants on Faith Valencia's contribution grid." />
+</picture>
 
 ## `ESTABLISH CONNECTION`
 

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="title description">
+  <title id="title">HELLO, INTERNET. FAITH.EXE IS RUNNING</title>
+  <desc id="description">A gray retro desktop computer on a black background with a subtle square grid. A white terminal prompt and blinking underscore sit inside the monitor.</desc>
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 H 0 V 36" fill="none" stroke="#242424" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <style>
+    .cursor { animation: blink 1.4s step-end infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  </style>
+
+  <!-- Self-contained vector artwork: no scripts, external fonts, or images. -->
+  <path fill="#111111" d="M0 0h960v480H0z"/>
+  <path fill="url(#grid)" d="M0 16h960v448H0z"/>
+
+  <!-- Monitor, neck, and base share the same centered axis. -->
+  <path fill="#777777" d="M441 278h78v32h-78z"/>
+  <path fill="#999999" d="M306 40h348v240H306z"/>
+  <path fill="#171717" d="M324 58h312v196H324z"/>
+  <path fill="#999999" d="M396 306h168v14H396z"/>
+
+  <path d="m453 137 20 17-20 17" fill="none" stroke="#eeeeee" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path class="cursor" fill="#eeeeee" d="M484 181h40v6h-40z"/>
+
+  <g text-anchor="middle" font-family="Consolas, 'Liberation Mono', monospace">
+    <text x="480" y="387" fill="#ffffff" font-size="48" font-weight="700" letter-spacing="1">HELLO, INTERNET.</text>
+    <text x="480" y="435" fill="#b5b5b5" font-size="25" font-weight="400">FAITH.EXE IS RUNNING</text>
+  </g>
+</svg>

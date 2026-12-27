@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="88" viewBox="0 0 112 88" role="img" aria-labelledby="title">
+  <title id="title">Vercel</title>
+  <!-- Logo: Simple Icons, https://cdn.jsdelivr.net/npm/simple-icons@16/icons/vercel.svg; CC0. -->
+  <rect x="0.5" y="0.5" width="111" height="87" fill="#171717" stroke="#383838"/>
+  <g transform="translate(40 16) scale(1.333333)" fill="#eeeeee"><path d="m12 1.608 12 20.784H0Z"/></g>
+  <text x="56" y="70" text-anchor="middle" fill="#eeeeee" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">Vercel</text>
+</svg>
